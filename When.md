@@ -2,7 +2,7 @@
 
 ```ebnf
 when =
-("|" expression "->" expression)* ;
+("|" expression "->" expression)*
 "|" "->" expression ;
 ```
 
