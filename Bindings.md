@@ -10,9 +10,9 @@ x = true
 
 ## Var
 The var binding creates a mutable variable.
-```fs
-var x = 2
+```cs
+var x = false
 
 // this is valid
-x = 2
+x = true
 ```
