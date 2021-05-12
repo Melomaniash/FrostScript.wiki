@@ -35,13 +35,15 @@ var x = when
 When expressions can be nested
 ```cs
 // x is 3
-var x = when
+var x = when 
 {
-    | false -> 1
-    | false -> 2
-    | true -> when
-          true -> 3
-         | -> 4
-    | -> 5
+    false -> 1,
+    false -> 2,
+    true -> 
+        when {
+            true -> 3,
+            -> 4
+        },
+    -> 5
 }
 ```
