@@ -2,8 +2,8 @@
 
 ```ebnf
 when =
-("|" expression "->" expression)*
-"|" "->" expression ;
+"when" "{" (expression "->" expression)*
+"->" expression "}";
 ```
 
 ## Explanation
