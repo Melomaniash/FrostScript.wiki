@@ -8,9 +8,9 @@ when = "when" "{" (expression "->" expression)* "->" expression "}";
 
 A when expressions is essentially an if expression with a fancy syntax.
 The first clause that returns true will have it's body returned.
-```cs
+```fs
 // x is 3 
-var x = when 
+let x = when 
 { 
     false -> 1,
     false -> 2,
@@ -20,9 +20,9 @@ var x = when
 ```
 
 If none are true, the default will then be returned. Therefore, the default clause is mandatory.
-```cs
+```fs
 // x is 4
-var x = when
+let x = when
 {
     false -> 1,
     false -> 2,
@@ -31,9 +31,9 @@ var x = when
 }
 ```
 When expressions can be nested
-```cs
+```fs
 // x is 3
-var x = when 
+let x = when 
 {
     false -> 1,
     false -> 2,
