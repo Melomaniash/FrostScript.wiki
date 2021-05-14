@@ -1,8 +1,7 @@
 ## BNF
 
 ```ebnf
-when =
-"when" "{" (expression "->" expression)* "->" expression "}";
+when = "when" "{" (expression "->" expression)* "->" expression "}";
 ```
 
 ## Explanation
