@@ -4,19 +4,17 @@ for = "for" bind ("to" | "downto") expression "{" (statement)* "}" ;
 ```
 
 A for loop has three parts. A *bind statement*, an *expression* and a *body*.
+```
+for "bind statement"
+to "expression" {
+    "body"
+}
+```
 
 The bind statement is used to create a local binding that will be either incremented or decremented during the loop.
 The expression is a bool expression that when false, ends the for loop.
 The body is series of statements that are run at each iteration of the loop
 
-```fs
-// bind statement
-for let i = 0
-// end expression
-to i < 10 {
-    // body
-}
-```
 
 If the for loop uses the "to" keyword, the variable declared in the binding will be *incremented* by 1, if "downto" is used, the variable will be *decremented* by 1
 
@@ -53,8 +51,20 @@ while = "while" expression "{" (statement)* "}" ;
 
 A while loop has two parts. An *expression* and a *body*.
 ```
-
-while 
-true {
-    //body
+while "expression" {
+    "body"
 }
+```
+The expression must return a bool. while the expression is true, the body is executed.
+```fs
+while true {
+    print "crud, we are stuck in an infinite loop again" 
+}
+
+// the following will be printed to the console infinitely
+// "crud, we are stuck in an infinite loop again"
+// "crud, we are stuck in an infinite loop again" 
+// "crud, we are stuck in an infinite loop again" 
+// "crud, we are stuck in an infinite loop again"
+// ...
+```
