@@ -55,7 +55,7 @@ while "expression" {
     "body"
 }
 ```
-The expression must return a bool. while the expression is true, the body is executed.
+The expression must return a bool; While the expression is true, the body is executed.
 ```fs
 while true {
     print "crud, we are stuck in an infinite loop again" 
