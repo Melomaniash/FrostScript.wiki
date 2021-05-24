@@ -1,5 +1,5 @@
 ```ebnf
-when = "when" "{" (expression "->" expression)* "->" expression "}";
+when = "when" "{" (expression "->" expression ",")* "->" expression "}";
 ```
 A when expressions is essentially an if expression with a fancy syntax.
 The first clause that returns true will have it's body returned.
