@@ -5,8 +5,7 @@ A when expressions is essentially an if expression with a fancy syntax.
 The first clause that returns true will have it's body returned.
 ```fs
 // x is 3 
-let x = when 
-{ 
+let x = when { 
     false -> 1,
     false -> 2,
     true -> 3,
@@ -28,12 +27,10 @@ let x = when
 When expressions can be nested
 ```fs
 // x is 3
-let x = when 
-{
+let x = when {
     false -> 1,
     false -> 2,
-    true -> 
-        when {
+    true -> when {
             true -> 3,
             -> 4
         },
