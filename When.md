@@ -16,8 +16,7 @@ let x = when {
 If none are true, the default will then be returned. Therefore, the default clause is mandatory.
 ```fs
 // x is 4
-let x = when
-{
+let x = when {
     false -> 1,
     false -> 2,
     false -> 3,
