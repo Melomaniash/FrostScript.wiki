@@ -1,6 +1,9 @@
-# For
+# Loop
 ```ebnf
-for = "for" bind ("to" | "downto") expression "{" (statement)* "}" ;
+loop = ( "for" id "=" expression ("while" expression)? (("increment" | "decrement") id "by" expression)? |
+         "while" expression (("increment" | "decrement") id "by" expression)? )
+
+       "{" (expression)* "}" ;
 ```
 
 A for loop has three parts. A *bind statement*, an *expression* and a *body*.
