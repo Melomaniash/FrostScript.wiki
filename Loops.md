@@ -6,68 +6,35 @@ loop = ( "for" id "=" expression ("while" expression)? (("increment" | "decremen
        "{" (expression)* "}" ;
 ```
 
-A for loop has three parts. A *bind statement*, an *expression* and a *body*.
-```
-for "bind statement"
-to "expression" {
-    "body"
-}
-```
-
-The bind statement is used to create a local binding that will be either incremented or decremented during the loop.
-The expression is a bool expression that when false, ends the for loop.
-The body is series of statements that are run at each iteration of the loop
-
-
-If the for loop uses the "to" keyword, the variable declared in the binding will be *incremented* by 1, if "downto" is used, the variable will be *decremented* by 1
-
+A for loop has four parts. A *bind*, a *condition*, an *assignment* and a *body*.
 ```fs
-for let i = 0
-to i < 5 {
-    print i
-}
-
-// the following will be printed to the console
-// 0
-// 1
-// 2
-// 3
-// 4
-
-for let i = 0 
-downto i > -5 {
-    print i
-}
-
-// the following will be printed to the console
-// 0
-// -1
-// -2
-// -3
-// -4
-```
-
-# While
-```ebnf
-while = "while" expression "{" (statement)* "}" ;
-```
-
-A while loop has two parts. An *expression* and a *body*.
-```
-while "expression" {
+//bind
+for i = 0
+// condition
+while true
+//assignment
+increment i by 1 {
     "body"
 }
 ```
-The expression must return a bool; While the expression is true, the body is executed.
+
+The bind statement is used to create a local binding that only exists within the scope of the loop. this includes the condition and the assignment. <br />
+The condition, the loop will continue as long as the condition remains true. The condition is re-evaluated at the start of every iteration. <br />
+The assignment, this increments or decrements the variable given *by* the result of the given expression; In This case 1 <br />
+The body is series of statements that are run at each iteration of the loop. <br />
+
+All parts are optional. how ever there must be a For (bind) or a While (condition) clause.
+
 ```fs
 while true {
-    print "crud, we are stuck in an infinite loop again" 
+    print : "infinite loops"
 }
 
-// the following will be printed to the console infinitely
-// "crud, we are stuck in an infinite loop again"
-// "crud, we are stuck in an infinite loop again" 
-// "crud, we are stuck in an infinite loop again" 
-// "crud, we are stuck in an infinite loop again"
-// ...
+for i = 0
 ```
+
+If the While clause is omitted. The loop will continue infinitely
+```fs
+for i = 0 increment i by 1 {
+    print : "infinitely looping, loop " + i
+}
