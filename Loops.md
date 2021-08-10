@@ -1,4 +1,3 @@
-# Loop
 ```ebnf
 loop = ( "for" id "=" expression ("while" expression)? (("increment" | "decrement") id "by" expression)? |
          "while" expression (("increment" | "decrement") id "by" expression)? )
