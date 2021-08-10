@@ -23,14 +23,13 @@ The condition, the loop will continue as long as the condition remains true. The
 The assignment, this increments or decrements the variable given *by* the result of the given expression; In This case 1 <br />
 The body is series of statements that are run at each iteration of the loop. <br />
 
-All parts are optional, however there must be a For (bind) or a While (condition) clause.
+All parts are optional, however there must be a For (bind) or a While (condition) clause. <br />
+Additionally, the clauses must be in the order *bind*, *condition*, *assignment* 
 
 ```fs
 while true {
     print : "infinite loops"
 }
-
-for i = 0
 ```
 
 If the While clause is omitted. The loop will continue infinitely
