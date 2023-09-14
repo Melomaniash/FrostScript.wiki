@@ -1,4 +1,4 @@
 ##Print
 ```ebnf
-"print" expression
+print = "print" expression
 ```
