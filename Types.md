@@ -1,1 +1,2 @@
-## String
+## Strings
+The string type represents immutable text as a sequence of Unicode characters. 
