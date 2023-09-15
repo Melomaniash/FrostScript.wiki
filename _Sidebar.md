@@ -6,4 +6,3 @@
 # Expressions
 * [When](https://github.com/Melomaniash/FrostScript/wiki/When)
 * [Types](https://github.com/Melomaniash/FrostScript/wiki/Types)
-    * [String](https://github.com/Melomaniash/FrostScript/wiki/Types#String)
