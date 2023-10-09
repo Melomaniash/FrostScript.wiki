@@ -1,3 +1,3 @@
 ```ebnf
-if = "if" expression "->" expression ["else" expression ]
+if = "if" expression "->" expression ["else" expression]
 ```
