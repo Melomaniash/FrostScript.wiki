@@ -1,3 +1,3 @@
 ```ebnf
-loop = ("for" id "=" expression)? ("while" expression)? ("do" expression)* 
+loop = ("for" bind)? ("while" expression)? ("do" expression)* 
 ```
